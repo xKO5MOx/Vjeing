@@ -1,0 +1,21 @@
+# Native build output
+/build/
+cmake-build-*/
+/out/
+
+# Local development state and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# StageFlow user projects and media (never commit show materials)
+*.vjp
+Media/
+Cache/
+Backups/
+*.crash
+*.dmp
+*.log
